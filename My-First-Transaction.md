@@ -7,6 +7,6 @@ This document will guide you through executing your first transaction on the Vio
 You can interact with the blockchain, either through an SDK or through a command-line interface (CLI).
 
 # Violas SDK
-![Violas SDK structure](https://i.ibb.co/WyswmzD/SDK-structure.png | width=48)
+<img src="https://i.ibb.co/WyswmzD/SDK-structure.png" width="338">
 
 ## Linux Client
