@@ -20,7 +20,7 @@ We assume the following conditions:
 
 ### Clone the Violas SDK Demo repository
 ```
-git clone https://github.com/palliums/SDKDemo.git && cd libra
+git clone https://github.com/palliums/ViolasSDKDemo.git && cd ViolasSDKDemo
 ```
 _TODO: Provide a valid git_
 
