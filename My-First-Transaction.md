@@ -40,7 +40,7 @@ Client client = new Client(
                 "mint_test.key",    // (optional) Auth Key to mint coins
                 false,              // Sync on wallet
                 "",                 // Faucet server
-                "mnemonic"          // Mnemonic words filename TODO: rename the file as well
+                "mnemonic"          // Mnemonic words filename
         );
 ```
 #### Create Two Accounts
@@ -88,7 +88,6 @@ _TODO: Wait for Hunter's answers to complete this section._
         client.executeScript(1, scriptsPath+"publish.mv", new String[0]);
 
         long sequence = client.getSequenceNumber(1);
-        //var (txn, event) = client.getCommittedTxnsByAccSeq(1.toLong(), sequence - 1.toLong());
         Pair<String, String> txn_event = client.getCommittedTxnsByAccSeq(1, sequence - 1);
         System.out.println("Account 0 balance = " + txn_event.getKey() + txn_event.getValue());
 
@@ -124,3 +123,5 @@ _TODO: show the updated outprint result_
 
 
 Congratulations, you made your first transaction! 🎉
+
+
