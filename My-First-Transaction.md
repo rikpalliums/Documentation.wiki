@@ -4,7 +4,7 @@ This document will guide you through executing your first transaction on the Vio
 * [Violas White Paper](https://violas.io/documents/Violas-WhitePaper-EN.pdf)
 
 
-You can interact with the blockchain, either through an SDK or through a command-line interface (CLI).
+You can interact with the blockchain, either through an [SDK](#Violas-SDK) or through a [command-line interface](#Violas-CLI) (CLI).
 
 # Violas SDK
 This SDK allows any client to communicate with an authenticated Violas node in a straightforward way.
@@ -124,4 +124,21 @@ _TODO: show the updated outprint result_
 
 Congratulations, you made your first transaction! 🎉
 
+# Violas CLI
+
+## Connect to the Violas Network
+### Prepare the CLI
+```
+wget https://violas.io/client/violas-client-218.tar.gz
+tar -zxvf violas-client-218.tar.gz && cd violas-client/Ubuntu
+```
+
+### Let's connect to the testnet
+```
+./start_cli.sh
+```
+
+After a successful connection, you should now see the following:
+
+<img src="https://violas.io/img/code.png" width="700">
 
