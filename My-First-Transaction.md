@@ -129,6 +129,11 @@ You made your first transaction 🎉.
 Using the command-line interface is probably the easiest way to start interacting with an authenticated Violas node.
 In this section, we will take a look at how to run some basic instructions. Keep in mind that this guide is closely following the Libra CLI tutorial '[My First Transaction](https://developers.libra.org/docs/my-first-transaction)' since it constitutes the Violas core foundation.
 
+We assume the following conditions:
+* You are running on a Linux (e.g. Ubuntu 18.04) system.
+* You have a stable connection to the internet.
+* `git` is installed on your system.
+
 ## Connect to the Violas Network
 ### Prepare the CLI
 ```
