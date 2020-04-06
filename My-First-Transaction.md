@@ -57,7 +57,7 @@ Now we mint 100 and 50 vcoin (Violas coins) and assign them to _Account 0_ and _
 ```
 
 #### Transfer Coins 
-It's time to send some coins. _Account 0_ sends 42 vcoin to _Account 1_
+It's time to send some coins. _Account 0_ sends 42 vcoin to _Account 1_.
 ```java
         client.transfer(0, account1.getValue(), 42 * Client.MICRO_LIBRA_COIN); 
 ```
@@ -122,9 +122,12 @@ If everything goes well, you will see the following result:
 _TODO: show the updated outprint result_
 
 
-Congratulations, you made your first transaction! 🎉
+### Congratulations!
+You made your first transaction 🎉.
 
 # Violas CLI
+Using the command-line interface is probably the easiest way to start interacting with an authenticated Violas node.
+In this section, we will take a look at how to run some basic instructions. Keep in mind that this guide is closely following the Libra CLI tutorial '[My First Transaction](https://developers.libra.org/docs/my-first-transaction)' since it constitutes the Violas core foundation.
 
 ## Connect to the Violas Network
 ### Prepare the CLI
@@ -142,3 +145,47 @@ After a successful connection, you should now see the following:
 
 <img src="https://violas.io/img/code.png" width="700">
 
+## Create two accounts
+When creating an account, the CLI generates locally a key-pair. 
+Create the first account:
+```
+violas% account create
+```
+Now **repeat** the above command to create a second one. List the account created to verify that you're ready to continue:
+```
+violas% account list
+```
+
+If everything went smoothly, you should now see a similar output:
+```
+User account index: 0, address: f4a5c5b3f5f0f2e33994d63a43208d14b0e7a9c3d51a9e7afddbfd5f7fff910b, sequence number: 0, status: Local
+User account index: 1, address: 960b371211c92ccc0019a0952d7c68a3f63c435d88c165f0fefdbea62b136c39, sequence number: 0, status: Local
+Faucet account address: 000000000000000000000000000000000000000000000000000000000a550c18, sequence_number: 1168, status: Persisted
+```
+
+## Mint some Violas Coins
+Now we mint 100 and 50 vcoin (Violas coins) and assign them to _Account 0_ and _Account 1_ respectively. 
+```
+violas% account mint 0 100
+violas% account mint 1 50 
+```
+After the minting transactions have been posted, we can now query the current balances:
+```
+violas% query balance 0
+```
+At this point, _Account 0_ should have 100 coins:
+```
+Balance is: 100.000000
+```
+### Transfer Coins 
+It's time to send some coins. _Account 0_ sends 42 vcoin to _Account 1_.
+```
+violas% transfer 0 1 42
+```
+You can now check again the _Account 1_'s balance to verify the transaction:
+```
+violas% query balance 1
+Balance is: 92.000000
+```
+### Congratulations!
+You made your first transaction 🎉.
