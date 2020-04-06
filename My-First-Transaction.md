@@ -50,7 +50,7 @@ Let's create now a couple of accounts.
         Pair<Long,byte[]> account1 = client.createNextAccount();
 ```
 #### Mint Some Violas Coins
-Now we mint 100 and 50 vcoin (Violas coins) and assign them to _Account 0_ and _Account 1_ respectively. 
+We now mint 100 and 50 vcoin (Violas coins) and assign them to _Account 0_ and _Account 1_ respectively. 
 ```java
         client.mint(0, 100);
         client.mint(1, 50);
@@ -164,7 +164,7 @@ Faucet account address: 00000000000000000000000000000000000000000000000000000000
 ```
 
 ## Mint some Violas Coins
-Now we mint 100 and 50 vcoin (Violas coins) and assign them to _Account 0_ and _Account 1_ respectively. 
+We now mint 100 and 50 vcoin (Violas coins) and assign them to _Account 0_ and _Account 1_ respectively. 
 ```
 violas% account mint 0 100
 violas% account mint 1 50 
